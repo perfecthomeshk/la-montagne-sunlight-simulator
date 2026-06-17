@@ -45,3 +45,5 @@ Local copies of the key reference images are stored under:
 With the local server running, open:
 
 `http://127.0.0.1:8123/index.html?config=examples/la_montagne_rough.json`
+
+The default public entry now points to `examples/la_montagne_refined.json`.

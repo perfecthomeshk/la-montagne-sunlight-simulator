@@ -1,0 +1,238 @@
+{
+  "version": 1.6,
+  "latitude": 22.25,
+  "northAngle": 0,
+  "scaleRatio": 1,
+  "origin": {
+    "x": 0,
+    "y": 0
+  },
+  "buildings": [
+    {
+      "name": "La Montagne Tower 1A",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 4,
+      "unitSplitAngleDeg": 8,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": 14, "y": -24 },
+        { "x": 38, "y": -34 },
+        { "x": 66, "y": -16 },
+        { "x": 64, "y": 14 },
+        { "x": 50, "y": 34 },
+        { "x": 22, "y": 28 },
+        { "x": 18, "y": 8 },
+        { "x": 2, "y": -2 }
+      ],
+      "center": {
+        "x": 34.25,
+        "y": 1
+      }
+    },
+    {
+      "name": "La Montagne Tower 1B",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 4,
+      "unitSplitAngleDeg": 0,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": -74, "y": -34 },
+        { "x": -44, "y": -46 },
+        { "x": -6, "y": -42 },
+        { "x": 6, "y": -22 },
+        { "x": -6, "y": -6 },
+        { "x": -48, "y": -2 },
+        { "x": -74, "y": -12 },
+        { "x": -82, "y": -24 }
+      ],
+      "center": {
+        "x": -41,
+        "y": -23.5
+      }
+    },
+    {
+      "name": "La Montagne Tower 1C",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 4,
+      "unitSplitAngleDeg": 30,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": -8, "y": -56 },
+        { "x": 20, "y": -72 },
+        { "x": 54, "y": -50 },
+        { "x": 50, "y": -24 },
+        { "x": 28, "y": -14 },
+        { "x": 6, "y": -28 },
+        { "x": -20, "y": -18 },
+        { "x": -34, "y": -34 }
+      ],
+      "center": {
+        "x": 12,
+        "y": -37
+      }
+    },
+    {
+      "name": "La Montagne Tower 2A",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 5,
+      "unitSplitAngleDeg": -10,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": -50, "y": 26 },
+        { "x": -18, "y": 14 },
+        { "x": 18, "y": 22 },
+        { "x": 24, "y": 50 },
+        { "x": 4, "y": 72 },
+        { "x": -34, "y": 70 },
+        { "x": -58, "y": 52 }
+      ],
+      "center": {
+        "x": -16.29,
+        "y": 43.71
+      }
+    },
+    {
+      "name": "La Montagne Tower 2B",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 5,
+      "unitSplitAngleDeg": 18,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": 12, "y": 22 },
+        { "x": 42, "y": 26 },
+        { "x": 70, "y": 50 },
+        { "x": 62, "y": 80 },
+        { "x": 28, "y": 90 },
+        { "x": 4, "y": 68 },
+        { "x": 20, "y": 48 }
+      ],
+      "center": {
+        "x": 34,
+        "y": 54.86
+      }
+    },
+    {
+      "name": "La Montagne podium / clubhouse",
+      "floors": 4,
+      "floorHeight": 4,
+      "units": 1,
+      "totalHeight": 16,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -88, "y": -28 },
+        { "x": 70, "y": -34 },
+        { "x": 88, "y": 46 },
+        { "x": 64, "y": 102 },
+        { "x": -34, "y": 94 },
+        { "x": -78, "y": 64 },
+        { "x": -96, "y": 8 }
+      ],
+      "center": {
+        "x": -10.57,
+        "y": 36
+      }
+    },
+    {
+      "name": "Context Blue Coast blocks",
+      "floors": 32,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 101,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -198, "y": -120 },
+        { "x": -96, "y": -132 },
+        { "x": -72, "y": -24 },
+        { "x": -166, "y": -2 },
+        { "x": -210, "y": -56 }
+      ],
+      "center": {
+        "x": -148.4,
+        "y": -66.8
+      }
+    },
+    {
+      "name": "Context La Marina",
+      "floors": 33,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 104,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -190, "y": 52 },
+        { "x": -100, "y": 28 },
+        { "x": -62, "y": 112 },
+        { "x": -150, "y": 148 },
+        { "x": -208, "y": 102 }
+      ],
+      "center": {
+        "x": -142,
+        "y": 88.4
+      }
+    },
+    {
+      "name": "Context Southland",
+      "floors": 35,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 110,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -78, "y": 116 },
+        { "x": 26, "y": 104 },
+        { "x": 50, "y": 162 },
+        { "x": -56, "y": 178 }
+      ],
+      "center": {
+        "x": -14.5,
+        "y": 140
+      }
+    },
+    {
+      "name": "Context Police School Road",
+      "floors": 7,
+      "floorHeight": 3.2,
+      "units": 1,
+      "totalHeight": 22,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": 94, "y": -70 },
+        { "x": 164, "y": -64 },
+        { "x": 166, "y": 54 },
+        { "x": 94, "y": 60 }
+      ],
+      "center": {
+        "x": 129.5,
+        "y": -5
+      }
+    },
+    {
+      "name": "Context Nam Long Shan slope",
+      "floors": 4,
+      "floorHeight": 5,
+      "units": 1,
+      "totalHeight": 20,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": 86, "y": 74 },
+        { "x": 186, "y": 56 },
+        { "x": 194, "y": 176 },
+        { "x": 58, "y": 184 }
+      ],
+      "center": {
+        "x": 131,
+        "y": 122.5
+      }
+    }
+  ]
+}

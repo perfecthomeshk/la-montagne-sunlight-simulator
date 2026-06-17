@@ -53,12 +53,15 @@ echo "Building Sunlight Simulator local verification"
 echo
 
 check_file "index.html"
+check_file "la-montagne.html"
 check_file "editor.html"
 check_file "js/viewer.js"
 check_file "js/editor.js"
 check_file "css/viewer.css"
 check_file "css/editor.css"
 check_file "examples/sample_data.js"
+check_file "examples/la_montagne_refined.json"
+check_file "examples/la_montagne_rough.json"
 check_file "vendor/three-r128.min.js"
 check_file "vendor/OrbitControls-r128.js"
 
@@ -74,6 +77,12 @@ if grep -Eq 'cdnjs|cdn\.jsdelivr' index.html; then
   fail "index.html still contains runtime CDN script references"
 else
   ok "index.html has no runtime CDN script references"
+fi
+
+if grep -q 'examples/la_montagne_refined.json' la-montagne.html; then
+  ok "la-montagne.html opens the refined model"
+else
+  fail "la-montagne.html does not point to the refined model"
 fi
 
 echo
