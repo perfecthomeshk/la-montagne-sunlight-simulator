@@ -15,11 +15,7 @@ After Pages is enabled, open:
 
 ```bash
 cd /Users/Kent/Desktop/codex_test/building-sunlight-simulator
-git init
-git add .
-git commit -m "feat: publish La Montagne sunlight simulator"
-gh repo create <repo-name> --public --source=. --remote=origin --push
-gh api repos/:owner/<repo-name>/pages -X POST -f source.branch=main -f source.path=/
+./publish-github-pages.sh la-montagne-sunlight-simulator
 ```
 
 If `gh auth status` says the token is invalid, run:
@@ -28,4 +24,11 @@ If `gh auth status` says the token is invalid, run:
 gh auth login -h github.com
 ```
 
-Then repeat the `gh repo create` and `gh api .../pages` commands.
+Then repeat:
+
+```bash
+./publish-github-pages.sh la-montagne-sunlight-simulator
+```
+
+The script creates a public repository, pushes the current static site, enables
+GitHub Pages from `main` branch root, and prints the final URL.
