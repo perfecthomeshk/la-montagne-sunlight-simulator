@@ -1,0 +1,190 @@
+{
+  "version": 1.5,
+  "latitude": 22.25,
+  "northAngle": 0,
+  "scaleRatio": 1,
+  "origin": {
+    "x": 0,
+    "y": 0
+  },
+  "buildings": [
+    {
+      "name": "La Montagne Tower 1 rough",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 12,
+      "unitSplitAngleDeg": 0,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": -58, "y": -40 },
+        { "x": -18, "y": -48 },
+        { "x": 4, "y": -38 },
+        { "x": 32, "y": -52 },
+        { "x": 58, "y": -26 },
+        { "x": 42, "y": -4 },
+        { "x": 54, "y": 24 },
+        { "x": 20, "y": 34 },
+        { "x": 0, "y": 18 },
+        { "x": -44, "y": 22 },
+        { "x": -68, "y": 2 },
+        { "x": -52, "y": -18 }
+      ],
+      "center": {
+        "x": -2,
+        "y": -10.5
+      }
+    },
+    {
+      "name": "La Montagne Tower 2 rough",
+      "floors": 43,
+      "floorHeight": 3.1,
+      "units": 10,
+      "unitSplitAngleDeg": 0,
+      "totalHeight": 140,
+      "isThisCommunity": true,
+      "shape": [
+        { "x": -30, "y": 28 },
+        { "x": 12, "y": 18 },
+        { "x": 36, "y": 28 },
+        { "x": 62, "y": 48 },
+        { "x": 52, "y": 78 },
+        { "x": 18, "y": 86 },
+        { "x": -26, "y": 72 },
+        { "x": -42, "y": 48 }
+      ],
+      "center": {
+        "x": 10.25,
+        "y": 50.75
+      }
+    },
+    {
+      "name": "La Montagne podium and clubhouse rough",
+      "floors": 5,
+      "floorHeight": 3.5,
+      "units": 1,
+      "totalHeight": 18,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -72, "y": -8 },
+        { "x": 68, "y": -10 },
+        { "x": 76, "y": 76 },
+        { "x": 20, "y": 98 },
+        { "x": -56, "y": 82 },
+        { "x": -82, "y": 28 }
+      ],
+      "center": {
+        "x": -7.67,
+        "y": 44.33
+      }
+    },
+    {
+      "name": "Blue Coast north block rough",
+      "floors": 38,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 120,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -190, "y": -118 },
+        { "x": -104, "y": -124 },
+        { "x": -94, "y": -78 },
+        { "x": -174, "y": -66 }
+      ],
+      "center": {
+        "x": -140.5,
+        "y": -96.5
+      }
+    },
+    {
+      "name": "Blue Coast west block rough",
+      "floors": 38,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 120,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -178, "y": -62 },
+        { "x": -92, "y": -70 },
+        { "x": -76, "y": -18 },
+        { "x": -160, "y": -4 }
+      ],
+      "center": {
+        "x": -126.5,
+        "y": -38.5
+      }
+    },
+    {
+      "name": "La Marina rough",
+      "floors": 36,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 114,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -178, "y": 52 },
+        { "x": -100, "y": 34 },
+        { "x": -74, "y": 100 },
+        { "x": -152, "y": 132 }
+      ],
+      "center": {
+        "x": -126,
+        "y": 79.5
+      }
+    },
+    {
+      "name": "Southland rough",
+      "floors": 38,
+      "floorHeight": 3.15,
+      "units": 1,
+      "totalHeight": 120,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": -74, "y": 110 },
+        { "x": 18, "y": 104 },
+        { "x": 36, "y": 154 },
+        { "x": -58, "y": 166 }
+      ],
+      "center": {
+        "x": -19.5,
+        "y": 133.5
+      }
+    },
+    {
+      "name": "Police School Road low blocks rough",
+      "floors": 8,
+      "floorHeight": 3.2,
+      "units": 1,
+      "totalHeight": 26,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": 82, "y": -68 },
+        { "x": 154, "y": -62 },
+        { "x": 156, "y": 48 },
+        { "x": 90, "y": 58 }
+      ],
+      "center": {
+        "x": 120.5,
+        "y": -6
+      }
+    },
+    {
+      "name": "Nam Long Shan slope placeholder",
+      "floors": 6,
+      "floorHeight": 4,
+      "units": 1,
+      "totalHeight": 24,
+      "isThisCommunity": false,
+      "shape": [
+        { "x": 88, "y": 70 },
+        { "x": 178, "y": 54 },
+        { "x": 188, "y": 168 },
+        { "x": 64, "y": 176 }
+      ],
+      "center": {
+        "x": 129.5,
+        "y": 117
+      }
+    }
+  ]
+}
